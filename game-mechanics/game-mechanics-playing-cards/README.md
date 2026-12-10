@@ -3,6 +3,7 @@
 #### General Rules:
 
 1. Activating, materializing, or bestowing a card is considered playing that card.
+   1. The Hand is the default zone from which a card is activated; the Material Deck is the default zone from which a card is materialized; the Pantheon zone is the default zone from which a card is bestowed.
 2. A card can only be played if a player has control of that card or is given play permissions for that card.
 3. If playing a card is illegal, the actions directly taken to play that card are canceled and the game state will revert to the point before the attempt to play that card was made.
 4. All cards in the Effects Stack are controlled by the player who played them.

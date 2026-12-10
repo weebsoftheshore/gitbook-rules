@@ -6,23 +6,14 @@ description: Steps taken to start a game of Grand Archive, including Turn One
 
 ### Standard Games
 
-1. Each player places their material deck and main deck in the appropriate zones
-2. &#x20;Each player shuffles their main deck to ensure it is sufficiently randomized
-3. &#x20;Players present their main decks to their opponents to shuffle and/or cut
+1. Each player places their material deck and main deck in the appropriate zones.
+2. &#x20;Each player shuffles their main deck to ensure it is sufficiently randomized.
+3. &#x20;Players present their main decks to their opponents to shuffle and/or cut.
 4. Players randomly determine the first turn player. This may be done through any randomization method that all players agree to.
-5. In turn order, players perform any pre-game actions.
-6. All players will reveal their starting Lv 0 champion from their respective material decks and place them onto the field. In turn order, players will resolve the On Enter abilities for obtaining their starting hands. Players can't gain the [Opportunity](../game-mechanics/game-mechanics-timing-and-permissions.md) to perform player actions until all of these abilities are resolved.
-7. &#x20;The first player takes their first turn.
-
-
-
-{% hint style="success" %}
-<img src="../.gitbook/assets/22792b18-3769-4eca-b354-5399959a7018.jpg" alt="" data-size="original">&#x20;
-
-
-
-E.g., Cards like The Looking Glass have abilities that allow players to begin the game with it on the field. During step 5, they would be allowed to acknowledge the ability as a special game action and place this card on the field. When the game begins, it will treat this card as having been in play before the first turn.
-{% endhint %}
+5. All players will reveal their starting Lv 0 champion from their respective material decks and place them onto the field. In turn order, players will resolve the On Enter abilities for obtaining their starting hands. Players can't gain the [Opportunity](../../game-mechanics/game-mechanics-timing-and-permissions.md) to perform player actions until all of these abilities are resolved.
+6. &#x20;The first player takes their first turn.
+   1. The game is considered to have started when the first player takes their first action, excluding pre-game actions.
+   2. Players should take any [pre-game actions](pre-game-actions.md) before this step, based on their timing. Timing is determined by which of the Starting the Game steps it would precede.
 
 
 
@@ -42,9 +33,8 @@ E.g., Cards like The Looking Glass have abilities that allow players to begin th
 2. Each player shuffles their main deck to ensure it is sufficiently randomized
 3. Players present their main decks one of their opponents to shuffle and/or cut
 4. Players randomly determine the first turn player. This may be done through any randomization method that all players agree to. With more than two players, Pantheon player turn order is decided by going clockwise from the first turn player.
-5. In turn order, players perform any pre-game actions.
-6. All players will reveal their starting Lv 0 champion from their respective material decks and place them onto the field. In addition, each player puts a Pantheon Barrier token into play.  In turn order, players will resolve the On Enter abilities for obtaining their starting hands. Players can't gain the [Opportunity](../game-mechanics/game-mechanics-timing-and-permissions.md) to perform player actions until all of these abilities are resolved.
-7. The first player takes their first turn, starting with the Draw Phase.
+5. All players will reveal their starting Lv 0 champion from their respective material decks and place them onto the field. In addition, each player puts a Pantheon Barrier token into play.  In turn order, players will resolve the On Enter abilities for obtaining their starting hands. Players can't gain the [Opportunity](../../game-mechanics/game-mechanics-timing-and-permissions.md) to perform player actions until all of these abilities are resolved.
+6. The first player takes their first turn, starting with the Draw Phase.
 
 #### Pantheon Games - Turn One
 

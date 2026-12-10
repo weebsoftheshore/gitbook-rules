@@ -23,9 +23,11 @@ State-based effects occur as a result of conditions in the state of the game bei
 9. Resolution: As a card activation/materialization/bestowment resolves, it will check to see if the source of that resolving instance has any other instances (copies or a non-copy) pending resolution. If there are no remaining instances, the card will be removed from the Effects Stack and moved to its corresponding zone. If the final resolving instance of an object-based card type is the non-copied instance, the card will be moved to the field to represent that object.
 10. Activations/Materializations/Bestowments: While an activation/materialization/bestowment is pending resolution, the game will check legality for its resolution, including the presence of its source card in the effects stack. If that activation/materialization/bestowment doesn't have its corresponding source card, it will fizzle.
     1. Restriction abilities are checked statically as part of state-based checks while a card, ability, or other effect is pending resolution. If the requirements to unlock the restriction are not met when they are checked, the restriction ability is lost statically. This will simultaneously cause any dependent effects or targeting statuses to stop and can cause fizzling.
+11. Links: Objects that lose their Link ability will cause both the object it was linked to and itself to stop being linked. If an object with a Link ability leaves the field, the Link ability will stop functioning.
 
 {% hint style="info" %}
 <img src="../../.gitbook/assets/froistbind.jpg" alt="" data-size="original">\
 \
 E.g., If Frostbind banishes the card that is a source for one or more card activations that are pending resolution, each of those instances will Fizzle as a result of the state-based checks that occur after Frostbind resolves and banishes that card.
 {% endhint %}
+

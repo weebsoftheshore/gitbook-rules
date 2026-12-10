@@ -1,6 +1,6 @@
-# Ordering and Tracking
+# Ordering Cards
 
-#### General Rules
+#### General Rules:
 
 1. If a player is instructed to place a revealed card or a card whose identity/characteristics have become public information in a specific zone, the card will follow the information privacy of the respective zone in which it is placed. E.g., if a card were to be placed third from the top of a deck, the card should be ordered in the deck face down and will remain private. The tracking of cards' positions in this manner is the responsibility of the player(s) who wish(es) to track it.
 2. If a player is instructed to simultaneously place two or more cards in a specific place or places in an ordered private zone, such as the Main Deck, the owner of the cards chooses the order and positions they are placed, according to the effect. The owner of those cards and the zone in which they were placed does not reveal the order of those cards to other players, even if the cards were previously public information.
@@ -10,11 +10,11 @@
 {% hint style="warning" %}
 ![](../../.gitbook/assets/image.png)![](<../../.gitbook/assets/image (1).png>)\
 \
-E.g., For Advent of the Stormcaller, even though the top **LV** cards are revealed to all players in a game, only the controlling player will see the way the cards get ordered into the deck. The other players may only know how many cards were positioned to either the top or the bottom, but they are not allowed information as to which cards were placed where and in what order. Similarly, for Angelic Channeling, even though the cards were public in Banishment, opponents will not know the order of the cards (if it was two or more).
+E.g., For rule 5, using Advent of the Stormcaller as an example, even though the top **LV** cards are revealed to all players in a game, only the controlling player will see the way the cards get ordered into the deck. The other players may only know how many cards were positioned to either the top or the bottom, but they are not allowed information as to which cards were placed where and in what order. Similarly, for Angelic Channeling, even though the cards were public in Banishment, opponents will not know the order of the cards (if it was two or more).
 {% endhint %}
 
 4. If an effect instructs a player to place a card into an undefined location in an ordered set of cards, the card should be placed into a default position in that zone by assigning non-existent locations with a null value to place the card.
-   1. If the zone does not exist, the card will not move from its current location.<br>
+5. If the zone does not exist, the card will not move from its current location.<br>
 
 {% hint style="info" %}
 <img src="../../.gitbook/assets/image0.jpg" alt="" data-size="original">\

@@ -10,10 +10,19 @@ Reminder text for abilities on card printings may not exactly reflect the entry 
 
 
 
+#### Active Memory
+
+1. Active Memory is a static ability of objects that means, "While paying for a memory cost, you may sacrifice this object to pay for 1 of that cost."
+2. When paying a memory cost, the part of the cost paid with Active Memory must be declared before determining the number of cards that are randomly banished as part of paying for memory costs.
+   1. If a player is paying a cost with both Active Memory and Floating Memory, they may select any of them in any combination, as long as it is before any random memory cost payment is performed.
+3. Active Memory is redundant.
+
+
+
 #### Aenean Progression
 
-* Aenean Progression is a static ability of cards that says "this card costs 2 more to activate for each time you've resolved a card with Aenean Progression this game."
-* The cost of the card will not increase if the card was activated but not resolved.
+1. Aenean Progression is a static ability of cards that says "this card costs 2 more to activate for each time you've resolved a card with Aenean Progression this game."
+2. The cost of the card will not increase if the card was activated but not resolved.
 
 
 
@@ -47,8 +56,6 @@ Reminder text for abilities on card printings may not exactly reflect the entry 
 
 
 
-
-
 #### Brew
 
 1. Brew is a static ability that allows cards to be activated using an alternative cost involving sacrificing ingredients (typically summoned by[ gathering](game-terms.md#gather)). The Brew keyword will list the objects needed for the alternative cost.
@@ -74,6 +81,15 @@ Reminder text for abilities on card printings may not exactly reflect the entry 
 2. If that ability does not resolve for any reason, the ability is still activated, and the cascade ability will advance to the next count on the subsequent activation or trigger.
 3. Copying a cascade ability will not advance the count of times the ability has been activated or triggered and will place an additional instance of the pending effect on the Effects Stack for resolution.
 4. Cascade abilities are instanced per object; if that object were to leave the field, the new object of that card will have new cascade abilities that will not track how many times the old object had triggered or activated its cascade ability.
+
+
+
+#### Casella Sings
+
+1.  Casella Sings is a keyworded player action which means, "You may copy a Song card from your [Song deck](../game-mechanics/game-mechanics-game-zones/game-zones-unlockable-decks.md) and activate that copy. If you do,m turn the copied card face up if it's face down."
+
+    1. The Song Deck is a private card zone that may contain up to four Song cards.
+    2. Song cards are activated by paying its Aria cost, and Aria costs are paid by removing that many Aria counters from your champion.
 
 
 
@@ -221,6 +237,11 @@ If an effect would banish an ephemeral card, that card will still be able to tra
 
 
 
+#### Exalted Resonance
+
+1. Exalted Resonance is a static ability which means, "As long as another player has the exalted element enabled, you may play this card ignoring its exalted elemental requirement."
+2. You may still activate cards with Exalted Resonance if the exalted element is unlocked for you.
+
 
 
 #### Fast Activation
@@ -240,8 +261,9 @@ If an effect would banish an ephemeral card, that card will still be able to tra
 #### Floating Memory
 
 1. Floating Memory is a static ability which means “While paying for a memory cost, you may banish this card from your graveyard to pay for 1 of that cost.”
-2. When paying a memory cost, the part of the cost paid with floating memory must be declared before determining the number of cards that are randomly banished as part of paying for memory costs.
-3. Floating memory is redundant.
+2. When paying a memory cost, the part of the cost paid with Floating Memory must be declared before determining the number of cards that are randomly banished as part of paying for memory costs.
+   1. If a player is paying a cost with both Active Memory and Floating Memory, they may select any of them in any combination, as long as it is before any random memory cost payment is performed.
+3. Floating Memory is redundant.
 
 
 
@@ -315,7 +337,7 @@ If an effect would banish an ephemeral card, that card will still be able to tra
 
 #### Kindle N
 
-1. Kindle is a static ability which means "You may banish up to N fire element cards fromyour graveyard as you activate this card. Each one pays for 1 reserve of this card's cost."
+1. Kindle is a static ability which means "You may banish up to N fire element cards from your graveyard as you activate this card. Each one pays for 1 reserve of this card's cost."
 2. Kindle does not modify a card's cost characteristics regardless of how its payment is opted for.
 
 
@@ -464,7 +486,7 @@ E.g., Champion Link, Ally Link. The target object of the Link is the Linked obje
 1. On Hit is a triggered ability condition.
 2. On units, On Hit means “When this deals combat damage to an attackable object.”
    1. On Hit will trigger off of hitting a Siegeable domain with damage dealt in the form of loss of durability counters from that domain.
-3. On intents and weapons, On Hit means “When an attack or retaliation using this deals combat damage to an attackable object”
+3. On intents and weapons, On Hit means “When an attack or retaliation wielding this deals combat damage to an attackable object”
 
 {% hint style="info" %}
 E.g. On Hit triggers on any unit being dealt combat damage, typically through attacks or retaliations. On Ally Hit triggers only when the combat damage is dealt to an ally unit. On Champion Hit triggers only when the combat damage is dealt to a champion unit.
@@ -491,8 +513,15 @@ See [killed](game-terms.md#dies): "A unit is only considered to... have died or 
 
 #### On Leave
 
-1. On Leave is a triggered ability condition that means “When this leaves the field.”
+1. On Leave is a triggered ability condition that means, “When this leaves the field.”
 2. On Leave triggers from the field and considers the source of the ability as the object that left play, not the card itself that is moved to another zone.
+
+
+
+#### On Premiere
+
+1. On Premiere is a triggered ability condition of Song Cards that means, "Trigger this ability when you activate this card, and only if it's the first time you've activated a card with this name this game."
+   1. On Premiere will only consider the first activation of a song card with that name for On Premiere. Different songs can trigger On Premiere, but only on the first instance of each of those songs being activated.
 
 
 
@@ -568,6 +597,13 @@ See [killed](game-terms.md#dies): "A unit is only considered to... have died or 
 2. If an object receives Spellshroud while being targeted by a spell, that target would be considered an illegal target.
    1. If that target was the only specified necessary target for the spell, the spell will fizzle.
 3. Spellshroud is redundant.
+
+
+
+#### Spirit Dissonance
+
+1. Spirit Dissonance is a triggered ability of some Spirit Champion cards which means, "At the beginning of the first main phase of the game, each player puts a card from their hand or memory on the bottom of their deck."
+2. Spirit Dissonance will only trigger once per game, regardless of how many instances of the ability there are across the objects on the field.
 
 
 

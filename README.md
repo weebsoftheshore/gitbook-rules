@@ -14,6 +14,37 @@ To check out the rulebook and the exact list of changes via GitHub, [click here]
 
 
 
+December 10th, 2026
+
+* Rules updated for .asphodel/cantabile.
+  * Song Deck (see [Unlockable Decks](game-mechanics/game-mechanics-game-zones/game-zones-unlockable-decks.md) and [Unlockable Cards](general-rules/general-rules-card-types/card-types-supertypes.md#unlockable))
+  * Keywords
+    * [Casella Sings](glossary/keywords-and-abilities.md#casella-sings)
+    * [Exalted Resonance](glossary/keywords-and-abilities.md#exalted-resonance)
+    * [Active Memory](glossary/keywords-and-abilities.md#active-memory)
+    * [Spirit Dissonance](glossary/keywords-and-abilities.md#spirit-dissonance)
+    * [On Premiere](glossary/keywords-and-abilities.md#on-premiere)
+  * Game Terms
+    * [Devoted](glossary/game-terms.md#devoted-to)
+    * [Compiled](glossary/game-terms.md#compiled) state
+    * [Finale](glossary/game-terms.md#label-keywords) (label keyword)
+  * [Aria Cost](general-rules/general-rules-parts-of-a-card/parts-of-a-card-cost.md) and [Counters](game-mechanics/game-mechanics-counters.md#aria)
+  * Updated [Paying for Costs](game-mechanics/game-mechanics-playing-cards/playing-cards-card-activation.md) for Azrael's Sacrifice.
+  * Updated order in [Starting the Game](general-rules/general-rules-starting-the-game/) to reflect the ability to complete pre-shuffle pre-game actions. The Looking Glass example has been moved.
+  * Updated rules to support modification of [dice rolls](game-mechanics/game-mechanics-miscellaneous-topics/die-results-d-effects.md) (e.g., Greater Boon of Rakko).
+* Other:
+  * Clarified rules for default play zones
+  * Updated section on cost for Aria counters
+  * Fixed wordings in properties and states
+  * Fixed ruling bug that could suggest Boons may be bestowed more than once
+  * Updated sections on [tracking](game-mechanics/game-mechanics-miscellaneous-topics/tracking-information.md) and [ordering](game-mechanics/game-mechanics-miscellaneous-topics/ordering-cards.md); they are now separate sections. Increased clarity for tracking as it relates to information of cards.
+  * Fixed a bug under resolution that did not match with state-based checks.
+  * Correctly updated Bulwark counters to use "object" instead of "unit"
+  * Corrected consistency on champion attack declarations
+  * Typos
+
+
+
 October 16th, 2026
 
 * Added entries for taking extra turns and the marked state for DTR Alter release.
@@ -143,7 +174,7 @@ April 4th, 2026
 
 * Rulebook cleanups:
   * Fixed pantheon format rules issue
-  * Added [Ordering and Tracking](game-mechanics/game-mechanics-miscellaneous-topics/ordering-and-tracking.md) section. This applies to card ordering, typically for the main deck, and applies to effects like Glimpse, as well.
+  * Added [Ordering and Tracking](game-mechanics/game-mechanics-miscellaneous-topics/ordering-cards.md) section. This applies to card ordering, typically for the main deck, and applies to effects like Glimpse, as well.
   * Various QOL, "implied mechanics" clarifications
   * Other fixes
 
@@ -153,7 +184,7 @@ March 28th, 2026
 
 * Rulebook updated in anticipation of Radiant Origins:
   * Added section on [Boons](general-rules/general-rules-card-types/card-types-boons.md) and how to [Bestow](game-mechanics/game-mechanics-playing-cards/playing-cards-bestowing-boons.md) Boons.
-  * Added Pantheon rules in [Starting the Game](general-rules/general-rules-starting-the-game.md#pantheon-games)
+  * Added Pantheon rules in [Starting the Game](general-rules/general-rules-starting-the-game/#pantheon-games)
   * Added [Pantheon](game-mechanics/game-mechanics-game-zones/game-zones-pantheon.md) to Zones
   * Included Pantheon tag in border information
   * Added section on [Statuses](game-mechanics/game-mechanics-statuses.md)
@@ -181,7 +212,7 @@ December 4th, 2025
 * Entries added for Phantom Monarchs Release
   * Fractured Memories and Phantasmagoria added as Masteries
   * Interdiction is added to Keywords
-  * MAJOR RULE CHANGE!!! - Each player now begins the game with their starting Lv 0 champion in play and resolves each of the On Enter abilities in turn order before the first turn player takes their turn. Read more in [Starting the Game](general-rules/general-rules-starting-the-game.md) and [Turn Order](game-mechanics/game-mechanics-turn-order/). This rule change is effective on December 5th, 2025 with the launch of Phantom Monarchs.
+  * MAJOR RULE CHANGE!!! - Each player now begins the game with their starting Lv 0 champion in play and resolves each of the On Enter abilities in turn order before the first turn player takes their turn. Read more in [Starting the Game](general-rules/general-rules-starting-the-game/) and [Turn Order](game-mechanics/game-mechanics-turn-order/). This rule change is effective on December 5th, 2025 with the launch of Phantom Monarchs.
     * (This rule change also cleans up the Eternal Magistrate issue \*whew\*)
   * Masteries can get counters (kind of implied, but rules are a little more explicit now)
   * Broadened language regarding the Ephemeral property (applies to card activations as well as objects; activations that would become objects are only ephemeral when they hit the field, whilst Actions (or non-object) and like card activations become ephemeral on the stack.

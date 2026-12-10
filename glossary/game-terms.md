@@ -30,6 +30,14 @@
 
 
 
+#### Compiled
+
+1. Compiled is a state of cards in banishment.
+2. Effects may move cards to banishment or banish a card compiled, which will make that card compiled in banishment.
+3. Players may activate compiled cards they own from their banishment.
+
+
+
 #### Control and Ownership
 
 1. Control of an object or card activation is given to the player who activated the corresponding card by default.
@@ -74,6 +82,15 @@
 {% hint style="warning" %}
 Banishment as a result of a destruction effect does not allow effects dependent upon that object dying or being sent to the graveyard to happen as there is not a time during the game in which that card can be considered to have entered the graveyard.
 {% endhint %}
+
+
+
+#### Devoted (to)
+
+1. Devoted is a property of players.
+2. A player is devoted when they have two or more [boons](../general-rules/general-rules-card-types/card-types-boons.md) from the same God or Aspect in their Pantheon.
+   1. Devotion will only count face-up boons in the Pantheon Zone.
+   2. A player is not devoted if they don't fulfill the condition in 2.
 
 
 
@@ -124,7 +141,7 @@ If it would be banished instead of being sent to the graveyard, the card is, by 
 
 1. The element of a card is represented by a name and symbol on the top right of its card face.
 2. Elements apply a restriction on players from playing cards unless that element is within the element identity of one of their champions.
-3. Elements fall under three categories: Norm, Basic, a d Advanced.
+3. Elements fall under three categories: Norm, Basic, and Advanced.
    1. Norm is a default element without any restrictions; players always have access to playing cards of this element.
    2. Basic elements are Water, Fire, and Wind, and are typically unlocked by the Level 0 champion that is put into play during the start of a game. Other effects can enable these elements as well.
    3. Advanced elements are any elements that do not fall under either Norm or the Basic element categories. These elements are typically unlocked either after a champion reaches level 3 in its lineage or under special circumstances.
@@ -240,6 +257,7 @@ Combat damage is any damage dealt directly by units during combat based on attac
 * Harmonize: This keyword represents that a card will offer additional effects based on whether a Melody subclass card was activated previously during this turn during the resolution of the card.
 * Upkeep: This keyword presents a cost or condition that must be fulfilled each turn, usually with the adverse effect of not fulfilling the upkeep condition.
 * Equestrian: This keyword reflects abilities that function in conjunction with controlling a Horse ally. The Horse ally may have any typing so long as "Horse" exists as a subtype and "Ally" exists as a type.
+* Finale: This keyword reflects the condition on some Song cards as they resolve. The condition for their last effects is dependent on whether there are four or more face-up cards in the [Song Deck](../game-mechanics/game-mechanics-game-zones/game-zones-unlockable-decks.md). Songs are turned face up in the Song Deck when [Casella Sings](keywords-and-abilities.md#casella-sings).
 
 
 

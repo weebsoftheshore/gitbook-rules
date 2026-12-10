@@ -10,3 +10,4 @@ The Hand zone is referred to by the term “hand.”
 
 2. There is no maximum hand size.
 3. Any card that is sent to hand is sent to its owner’s hand.
+4. The hand is the default zone from which cards are played.

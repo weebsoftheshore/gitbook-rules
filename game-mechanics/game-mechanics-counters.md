@@ -21,10 +21,10 @@
 
 #### Bulwark
 
-1. Bulwark counters can be placed on units. They act as a continuous effect that prevents an instance of combat damage that would be dealt to that unit.
+1. Bulwark counters can be placed on objects. They act as a continuous effect that prevents an instance of combat damage that would be dealt to that object.
    1. Since bulwark counters work as a damage prevention effect, they function simultaneously with other damage replacement effects. As such, the owner of the objects receiving damage may select the order in which simultaneous effects apply.
-2. If a unit has a bulwark counter on it, the next time combat damage would be dealt to that unit, the damage is prevented and a bulwark counter is removed.
-3. Preventing damage with bulwark counters is not optional. If the unit would take a non-zero amount of damage, the damage prevention and removal of the bulwark counter must occur.
+2. If an object has a bulwark counter on it, the next time combat damage would be dealt to that object, the damage is prevented and a bulwark counter is removed.
+3. Preventing damage with bulwark counters is not optional. If the object would take a non-zero amount of damage, the damage prevention and removal of the bulwark counter must occur.
 4. Bulwark counters collectively apply only one replacement effect that removes a bulwark counter. This applies regardless of how many bulwark counters are on an object. No more than one counter may be removed per damage instance that is prevented.
    1. If unpreventable damage is dealt, only one bulwark counter is removed.
 

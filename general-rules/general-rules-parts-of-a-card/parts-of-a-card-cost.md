@@ -1,17 +1,17 @@
 # Parts of a Card - Cost
 
-The basic cost of the card is denoted on the top left corner of a card.&#x20;
+#### General Rules:
 
-General Rules:
-
-1. Costs are either reserve costs or memory costs; reserve costs are represented with a yellow color while Memory costs are represented with a blue color.&#x20;
+1. Costs of cards can come in different forms, represented by different colored circles denoted on the top left corner of a card.&#x20;
+   1. Reserve costs are represented by a yellow circle.
+   2. Memory costs are represented by a blue circle.
+   3. Aria costs are denoted by a circle with a pink music note.
 
 {% hint style="success" %}
 The “cost” of a card,when referred to in its rules text, refers to the cost type reflected in that card. A champion’s memory cost is located beneath its printed level.
 {% endhint %}
 
 2. If the number is a reserve cost, it represents the number of cards that must be placed into the [memory zone](../../game-mechanics/game-mechanics-game-zones/game-zones-memory.md) (also known as Memory) face-down from that player’s hand and [reserved](../../glossary/game-terms.md#reserve) until the next recollection as payment for that cost.
-   1. No Opportunity is given to players, and no player actions may be taken between the time cards are chosen for payment of a reserve cost and the time at which those cards are placed face-down in memory.
 
 {% hint style="warning" %}
 To pay for a reserve cost, select X other cards from your hand where X is the cost required to activate the desired card and place them into your Memory zone face-down.
@@ -20,9 +20,9 @@ To pay for a reserve cost, select X other cards from your hand where X is the co
 3. If the number is a memory cost, the cost must be paid by banishing randomly selected cards from the [Memory zone](../../game-mechanics/game-mechanics-game-zones/game-zones-memory.md).
    1. To pay for a Memory cost, X cards are randomly selected from the Memory zone, where X is the Memory cost to materialize the desired card.&#x20;
       1. Non-random forms of payment for a given cost are paid before random costs are paid.
-   2. No Opportunity is given to players and no player actions may be taken between the time cards are chosen for payment of a memory cost and the time at which those cards are banished.
-4. If there are any additional costs for playing a card or for activating abilities, they must be paid during the correct play method sequence.
-5. If a card or effect would specify a cost as a result of the card resolving, payment of these costs follows the rules text and timing therein.
+4. If the number is an Aria cost, a player pays that cost by removing that many Aria counters from that player's champion.
+5. If there are any additional costs for playing a card or for activating abilities, they must be paid during the correct play method sequence.
+6. If a card or effect would specify a cost as a result of the card resolving, payment of these costs follows the rules text and timing therein.
 
 {% hint style="danger" %}
 Effects and abilities can modify costs to be paid.
@@ -43,3 +43,4 @@ E.g., "Cards that cost less than 3" and "Cards that cost 0, 1, or 2" are not the
 
 10. Objects that have a cost of X will be treated as having a cost of 0.
     1. If an effect copies an object on the field with any values of X among its costs or of a previously set value for X, the copy will be made with those values of X set to 0.
+11. No Opportunity is given to players and no player actions may be taken between any of the steps involved in a player paying for a cost.
