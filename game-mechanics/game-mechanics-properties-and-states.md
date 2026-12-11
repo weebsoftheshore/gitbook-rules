@@ -55,7 +55,7 @@ For activation properties, the default state is the null version for each of the
 * Preserved (or not Preserved)
 * Ephemeral (or not Ephemeral)
 * Marked (or Unmarked)
-* Compiled (or not Compield)
+* Compiled (or not Compiled)
 
 {% hint style="info" %}
 Objects will default to being Awake. For all other state pairs among the listed properties, the property will be "off" (or non- / un- ) by default.

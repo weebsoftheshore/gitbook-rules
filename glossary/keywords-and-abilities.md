@@ -86,7 +86,7 @@ Reminder text for abilities on card printings may not exactly reflect the entry 
 
 #### Casella Sings
 
-1.  Casella Sings is a keyworded player action which means, "You may copy a Song card from your [Song deck](../game-mechanics/game-mechanics-game-zones/game-zones-unlockable-decks.md) and activate that copy. If you do,m turn the copied card face up if it's face down."
+1.  Casella Sings is a keyworded player action which means, "You may copy a Song card from your [Song deck](../game-mechanics/game-mechanics-game-zones/game-zones-unlockable-decks.md) and activate that copy. If you do, turn the copied card face up if it's face down."
 
     1. The Song Deck is a private card zone that may contain up to four Song cards.
     2. Song cards are activated by paying its Aria cost, and Aria costs are paid by removing that many Aria counters from your champion.
