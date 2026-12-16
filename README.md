@@ -12,7 +12,10 @@ To download the full PDF of the rulebook, [click here](https://rules.gatcg.com/~
 
 To check out the rulebook and the exact list of changes via GitHub, [click here](https://github.com/weebsoftheshore/gitbook-rules).
 
+\
+December 16th, 2026
 
+* The last big change was supposed to "fix" a discrepancy issue between resolution and state-based checks. The "fix" was made in the wrong direction to where the correct section was made to be worded incorrectly and created another discrepancy. This "fix" is undone and corrected. As a reminder, cards, abilities, and effects only resolve if all required targets are met. Invalidating any of the required targets (even if it's 1 out of 1000) still fizzles it entirely. There is no functional change to the rules.<br>
 
 December 10th, 2026
 
