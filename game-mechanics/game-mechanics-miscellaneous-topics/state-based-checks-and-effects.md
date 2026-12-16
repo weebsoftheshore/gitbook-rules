@@ -6,7 +6,7 @@ State-based effects occur as a result of conditions in the state of the game bei
 
 1. Checks to see if state-based conditions are met happen every time the state of the game changes in the time between a player losing or passing Opportunity and the moment at which another player receives Opportunity.
 2. The target of an activation, materialization, or trigger will be changed to no target or a null target if the previously assigned target becomes illegal or does not exist during state-based checks.
-   1. If all required targets of an activation, materialization, or trigger do not exist or are illegal, that activation, materialization, or trigger will fizzle.
+   1. If any of the required targets of an activation, materialization, or trigger do not exist or are illegal, that activation, materialization, or trigger will fizzle.  (See [Resolution 1.d.](../game-mechanics-playing-cards/playing-cards-resolution.md#checking-resolution))
 
 
 
